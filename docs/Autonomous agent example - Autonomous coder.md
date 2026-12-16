@@ -10,6 +10,10 @@ The agent does the full cycle:
 
 The final code review and merge stay with a human.
 
+![Autonomous agent example: Autonomous coder](../files/Autonomous%20agent%20example%20-%20Autonomous%20coder.png)
+
+Diagram: [Excalidraw (online)](https://app.excalidraw.com/s/4fuBV9gHb6h/4wl9dVCx0gF) · [.excalidraw file](../files/Autonomous%20agent%20example%20-%20Autonomous%20coder.excalidraw)
+
 ## Examples of such agents in Open Source
 - **GroeneAI** (ClickHouse) — an autonomous contributor that works 24/7 as a separate GitHub user: [github.com/groeneai](https://github.com/groeneai), [its PRs in ClickHouse](https://github.com/ClickHouse/ClickHouse/pulls?q=is%3Apr+author%3AgroeneAI), [article in the ClickHouse blog](https://clickhouse.com/blog/meet-groeneai-our-autonomous-contributor-to-clickhouse)
 - **NERV** — the open-source runtime GroeneAI is built on (a wrapper over Claude Code and Codex): [github.com/ClickHouse/nerve](https://github.com/ClickHouse/nerve)
